@@ -1,0 +1,6 @@
+{
+  "name": "FrameFlow",
+  "description": "Offline-only mobile video editor with local Room timeline storage and Media3 architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
